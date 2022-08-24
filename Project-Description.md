@@ -1,4 +1,5 @@
 * NEW
+
 The overall goal of the project is to explore different techniques for implementing a Verification Condition Generator, which itself can be formally verified. In the future it would be interesting to further investigate this approach for building a verified VC Generator for eBPF.
 
 The idea is that by writing the VC Generator in WhyML, we can formally verify the generator with Why3. Explicitly all lemmas and goals can be verified with little or no user involvement. Furthermore it should be possible to extract the generator in OCaml or C code based on the formalization.
