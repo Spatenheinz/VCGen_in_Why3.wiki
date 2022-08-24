@@ -15,7 +15,7 @@ In this project we will
 Learning Objectives:
 - Knowledge of previous work with program verification in Why3
 - Get a deeper understanding of what it takes to formally verify a program, and what limitations there are for verification. Hence, being able to explain exactly what it takes to prove lemmas and goals without any user envolvement.
-- Practical experience with formalizing functions that analyses and transforms an objective language in WhyML.
+- Practical experience with formalizing functions that analyses and transforms an object language in WhyML.
 
 # OLD
 
