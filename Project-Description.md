@@ -1,4 +1,4 @@
-* NEW
+# NEW
 
 The overall goal of the project is to explore different techniques for implementing a Verification Condition Generator, which itself can be formally verified. In the future it would be interesting to further investigate this approach for building a verified VC Generator for eBPF.
 
@@ -17,7 +17,7 @@ Learning Objectives:
 - Get a deeper understanding of what it takes to formally verify a program, and what limitations there are for verification. Hence, being able to explain exactly what it takes to prove lemmas and goals without any user envolvement.
 - Practical experience with formalizing functions that analyses and transforms an objective language in WhyML.
 
-* OLD
+# OLD
 
 The overall goal of the project is to investigate the possibility of writing a Verification Condition Generator, which itself can be formally verified. In the future it would be interesting to further investigate this approach for building a verified VC Generator for eBPF.
 
