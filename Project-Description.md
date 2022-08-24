@@ -18,6 +18,7 @@ Learning Objectives:
 - Practical experience with formalizing functions that analyses and transforms an objective language in WhyML.
 
 * OLD
+
 The overall goal of the project is to investigate the possibility of writing a Verification Condition Generator, which itself can be formally verified. In the future it would be interesting to further investigate this approach for building a verified VC Generator for eBPF.
 
 > Ken: Hmm. I don't agree the the formulation of the goal of the project. There is no question that it can be done, as it *has* already been done. I think the goal is something like "Explore different techniques for implementing a VC gen in why3, ..."
