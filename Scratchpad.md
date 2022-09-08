@@ -2,3 +2,5 @@
 * [Ghost Code in Action: Automated Verification of a Symbolic Interpreter](https://hal.inria.fr/hal-02276257)
 * [Weakest Precondition Calculus, Revisited using Why3](https://hal.inria.fr/hal-00766171)
 * [Formalizing Semantics with an Automatic Program Verifier](https://hal.inria.fr/hal-01067197)
+
+* [Strategies??] (https://cs.ru.nl/~M.Schoolderman/swan2019/lec/lec3.pdf)
