@@ -4,3 +4,4 @@
 * [Formalizing Semantics with an Automatic Program Verifier](https://hal.inria.fr/hal-01067197)
 
 * [Strategies??] (https://cs.ru.nl/~M.Schoolderman/swan2019/lec/lec3.pdf)
+* [A Formally Verified Interpreter for a Shell-like Programming Language](https://nicolas.jeannerod.fr/paper/Jeannerod+17b.pdf)
